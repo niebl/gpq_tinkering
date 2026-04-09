@@ -1,6 +1,6 @@
 # gpq_tinkering
 
-This template should help get you started developing with Vue 3 in Vite.
+Unfinished geoparquet visualisation project that was canceled early on. changes commited as-is. still very early
 
 ## Recommended IDE Setup
 
